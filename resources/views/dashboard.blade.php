@@ -28,7 +28,6 @@
                     </a>
                 </div>
                 <div>
-                    <!-- Прочий контент дашборда -->
                     You're logged in!
                 </div>
             </div>
